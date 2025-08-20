@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"   content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Validação de Formulário</title>
+<link rel="stylesheet" href="style.css">
+<script src="scrpt.js" defer></script>
+</head>
+<body>
+    <main id="form_container">
+        <div id="form_header">
+            <h1 id="form_title">Criar Conta</h1>
+            <button class="btn_default">
+                <i class="fa-solid fa-right-to-bracket"></i>
+            </button>
+        </div>
+        <form id="form">
+            <div id="input_container">
+                <div class="input_box">
+                    <label class="form_label" for="nome">Primeiro Nome</label>
+                    <div class="input_field">
+                        <input
+                            type="text"
+                            name="nome"
+                            id="nome"
+                            placeholder="Digite seu nome" class="form_control"
+                            required>
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+                <div class="input_box">
+                    <label class="form_label" for="sobrenome">Último Nome</label>
+                    <div class="input_field">
+                        <input
+                            type="text"
+                            name="sobrenome"
+                            id="sobrenome"
+                            placeholder="Digite seu último nome" class="form_control"
+                            required>
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+                <div class="input_box">
+                    <div>
+                        <label class="form_label" for="nascimento">Nascimento</label>
+                        <div class="input_field">
+                            <input
+                                type="date"
+                                name="nascimento"
+                                id="nascimento" class="form_control">
+                        </div>
+                    </div>
+                </div>
+                <div class="input_box">
+                    <div>
+                        <label class="form_label" for="email">Email</label>
+                        <div class="input_field">
+                            <input
+                                type="email"
+                                name="email"
+                                id="email"
+                                placeholder="exemplo@gmail.com" class="form_control"
+                                required>
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="input_box">
+                    <div>
+                        <label class="form_label" for="senha">Senha</label>
+                        <div class="input_field">
+                            <input
+                                type="password"
+                                name="senha"
+                                id="senha"
+                                placeholder="********" class="form_control"
+                                required>
+                            <i class="fa-solid fa-eye-slash icon_senha"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="input_box">
+                    <div>
+                        <label class="form_label" for="confirmarSenha">Senha</label>
+                        <div class="input_field">
+                            <input
+                                type="password"
+                                name="confirmarSenha"
+                                id="confirmarSenha"
+                                placeholder="********" class="form_control"
+                                required>
+                            <i class="fa-solid fa-eye-slash icon_senha"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="radio_container">
+                    <label class="form_label" for="genero">Gênero</label>
+                    <div id="genero_inputs">
+                        <div class="radio_box">
+                            <input
+                                type="radio"
+                                name="genero"
+                                id="feminino"
+                                value="feminino" class="form_control">
+                            <label class="form_label" for="feminino">Feminino</label>
+                        </div>
+                        <div class="radio_box">
+                            <input
+                                type="radio"
+                                name="genero"
+                                id="masculino"
+                                value="masculino" class="form_control"
+                                required>
+                            <label class="form_label" for="masculino">Masculino</label>
+                        </div>
+                        <div class="radio_box">
+                            <input
+                                type="radio"
+                                name="genero"
+                                id="outro"
+                                value="outro" class="form_control">
+                            <label class="form_label" for="outro">Outro</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class="btn_default">
+                <i class="fa-solid fa-check"></i>
+                Criar Conta
+            </button>
+        </form>
+    </main>
+</body>
+</html>
